@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="142" viewBox="0 0 720 142" role="img" aria-labelledby="title">
-  <title id="title">João Antônio Pires de Campos · Python, backend e dados</title>
+  <title id="title">lukete · Python, Backend e Dados</title>
   <defs>
     <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#10182f"/><stop offset="1" stop-color="#23315b"/>
@@ -19,7 +19,7 @@
   </g>
   <rect x=".5" y=".5" width="719" height="141" rx="17.5" fill="none" stroke="#8496d0" stroke-opacity=".42"/>
   <g font-family="DejaVu Sans, Arial, sans-serif">
-    <text x="25" y="57" font-size="32" font-weight="700" fill="#f7f8ff">João Antônio Pires de Campos</text>
-    <text x="25" y="99" font-size="27" font-weight="700" fill="#a7efe4">Python &#183; Backend e dados</text>
+    <text x="25" y="57" font-size="32" font-weight="700" fill="#f7f8ff">lukete</text>
+    <text x="25" y="99" font-size="27" font-weight="700" fill="#a7efe4">Python &#183; Backend e Dados</text>
   </g>
 </svg>

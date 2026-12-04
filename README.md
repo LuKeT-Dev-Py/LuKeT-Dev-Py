@@ -1,4 +1,4 @@
-![João Antônio Pires de Campos · Python, backend e dados](assets/perfil/cabecalho.svg)
+![lukete · Python, Backend e Dados](assets/perfil/cabecalho.svg)
 
 **Engenharia de Software na UniCesumar a partir de 2027** · Em preparação para o primeiro estágio
 
@@ -18,18 +18,17 @@
 
 ![Python](assets/badges/python.svg) ![MySQL](assets/badges/mysql.svg) ![Git](assets/badges/git.svg) ![Linux](assets/badges/linux.svg)
 
+- **Python:** funções, módulos, listas e dicionários, tratamento de erros, arquivos JSON e [testes com `unittest`](https://github.com/LuKeT-Dev-Py/career-tracker-python#testes).
+- **SQL com MySQL:** criação de tabelas com chaves primárias e estrangeiras, filtros e ordenação de consultas no [laboratório de SQL](https://github.com/LuKeT-Dev-Py/estudos-sql).
 - **Git e GitHub:** branches e pull requests.
 - **Linux e IA:** Pop!_OS, terminal e assistentes de IA para navegação, diagnóstico, personalização e ajustes de configuração.
 
-<details>
-<summary>Estudos em andamento</summary>
+**Outros projetos:** [Gerenciador de gastos](https://github.com/LuKeT-Dev-Py/gerenciador-de-gastos-python) · [Cinco mini projetos](https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos)
+
+## Estudos em andamento
 
 - **MySQL:** agregações com `COUNT(*)` e `GROUP BY`.
 - **Python:** melhorias no Career Tracker, como a contagem de resultados no filtro por status. O projeto usa JSON; o laboratório MySQL é separado.
 - **Inglês:** gramática e pronúncia com leitura em voz alta.
-
-</details>
-
-**Outros projetos:** [Gerenciador de gastos](https://github.com/LuKeT-Dev-Py/gerenciador-de-gastos-python) · [Cinco mini projetos](https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos)
 
 <sub>Base visual original criada com <a href="https://profile-readme-generator.com/">Profile Readme Generator</a>; apresentação reorganizada em Markdown.</sub>
