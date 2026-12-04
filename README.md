@@ -10,7 +10,8 @@ Aprendo desenvolvendo aplicações de terminal, corrigindo erros e registrando a
 
 | Projeto | O que faz | O que você encontra no código |
 | --- | --- | --- |
-| [Career Tracker](https://github.com/LuKeT-Dev-Py/career-tracker-python) | Cadastra, lista e edita candidaturas a vagas pelo terminal. | Validações em módulos, seleção por índice, gravação JSON, leitura em script separado e um teste com `unittest`. A recuperação automática no programa principal está em desenvolvimento. |
+| [Career Tracker](https://github.com/LuKeT-Dev-Py/career-tracker-python) | Cadastra, lista, filtra por status e edita candidaturas pelo terminal. | Recuperação automática dos dados em JSON ao abrir, validações e nove testes automatizados com `unittest`. |
+| [Estudos de SQL](https://github.com/LuKeT-Dev-Py/estudos-sql) | Laboratório de MySQL com dados fictícios de empresas, vagas e candidaturas. | Tabelas relacionadas por chaves estrangeiras, consultas com filtros e ordenação. É um laboratório separado; o Career Tracker usa JSON. |
 | [Gerenciador de gastos](https://github.com/LuKeT-Dev-Py/gerenciador-de-gastos-python) | Registra, consulta, edita e exclui gastos pessoais. | Funções, filtros por categoria, ordenação, total acumulado e validação de valores e datas. Os dados ficam em memória. |
 | [Mini projetos de estudos](https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos) | Reúne quatro aplicações curtas: registro de estudos, quiz, lista de leituras e analisador de textos. | Prática de funções, módulos, coleções, validação e persistência JSON na Lista de Leituras. Cada pasta tem seu próprio guia de execução. |
 
@@ -21,7 +22,7 @@ O Career Tracker é meu projeto principal. Os READMEs mostram como executar os p
 - Python: funções, módulos, listas, dicionários, tratamento de erros e leitura/gravação de arquivos JSON.
 - Git e GitHub: versionamento básico e publicação dos projetos.
 - Linux: uso pessoal do Pop!_OS e comandos básicos.
-- SQL: fundamentos em estudo.
+- SQL (MySQL): criação de tabelas, chaves primárias e estrangeiras, filtros e ordenação de consultas.
 
 ## Estudos em andamento
 
