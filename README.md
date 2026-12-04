@@ -37,10 +37,10 @@ Organizo o código em funções e módulos, trabalho com listas e dicionários e
 Crio tabelas com chaves primárias e estrangeiras e faço consultas com filtros e ordenação. Os scripts estão no [laboratório de SQL](https://github.com/LuKeT-Dev-Py/estudos-sql#como-reproduzir).
 
 ### Git e GitHub
-Uso Git para versionar código e GitHub para publicar projetos e documentar as mudanças.
+Uso Git para versionar código e GitHub para publicar projetos. Conheço o fluxo com **branches e pull requests** para separar, revisar e integrar alterações.
 
-### Linux
-Uso Pop!_OS e comandos básicos do terminal no dia a dia.
+### Linux e assistentes de IA
+Uso Pop!_OS e o terminal no dia a dia. Recorro a **assistentes de IA com autonomia** para me orientar no sistema, investigar erros, personalizar o ambiente e otimizar configurações.
 
 ## Estudos em andamento
 
