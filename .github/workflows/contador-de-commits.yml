@@ -1,0 +1,41 @@
+name: Atualizar contador de commits
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 11 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contador-de-commits.yml'
+      - 'scripts/atualizar_contador.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contador-de-commits-main
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Obter repositório
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Atualizar imagem
+        run: python3 scripts/atualizar_contador.py
+      - name: Publicar somente se a contagem mudou
+        shell: bash
+        run: |
+          arquivo=assets/perfil/luket-commits.svg
+          if git diff --quiet -- "$arquivo"; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$arquivo"
+          git commit -m "docs: atualiza contagem de commits públicos"
+          git push origin HEAD:main

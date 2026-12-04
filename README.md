@@ -1,4 +1,6 @@
-![lukete · Python, Backend e Dados](assets/perfil/lukete-backend-dados.svg)
+![LuKeT · Python, Backend e Dados · Contador de commits públicos](assets/perfil/luket-commits.svg)
+
+<sub>Commits de autoria da conta LuKeT-Dev-Py nas branches principais dos seus repositórios públicos, sem duplicatas.</sub>
 
 **Engenharia de Software na UniCesumar a partir de 2027** · Em preparação para o primeiro estágio
 
