@@ -14,13 +14,19 @@ Desenvolvo projetos de terminal em Python enquanto me preparo para meu primeiro 
 
 ### [Career Tracker](https://github.com/LuKeT-Dev-Py/career-tracker-python)
 
-Aplicação de terminal em Python para cadastrar, filtrar e editar candidaturas.
-O código mostra recuperação automática dos dados em JSON, validações e nove testes com `unittest`.
+Aplicação em Python para organizar candidaturas pelo terminal. Os registros ficam em JSON e são recuperados ao abrir o programa.
+
+**O que vale conferir:** no meu teste com `unittest`, a busca por ` ENTREVISTA ` precisa ignorar os espaços e as maiúsculas, retornar só as entrevistas e manter a ordem em que elas foram cadastradas.
+
+[Ver o teste em destaque](https://github.com/LuKeT-Dev-Py/career-tracker-python#teste-em-destaque) · [Ver a demonstração no terminal](https://github.com/LuKeT-Dev-Py/career-tracker-python#filtrar-por-status)
 
 ### [Estudos de SQL](https://github.com/LuKeT-Dev-Py/estudos-sql)
 
-Laboratório de MySQL com dados fictícios de empresas, vagas e candidaturas.
-Os scripts mostram chaves estrangeiras, filtros e ordenação. É um estudo separado da aplicação em Python, que usa JSON.
+Laboratório de MySQL com dados fictícios de empresas, vagas e candidaturas. É separado da aplicação em Python, que ainda usa JSON.
+
+**O que vale conferir:** um exercício em que mudar os parênteses de um filtro altera quais candidaturas aparecem, mesmo usando os mesmos operadores.
+
+[Ver o diagrama do banco](https://github.com/LuKeT-Dev-Py/estudos-sql#relações-do-banco) · [Ver o exercício de filtros](https://github.com/LuKeT-Dev-Py/estudos-sql/blob/main/sql/06_combinar_filtros.sql)
 
 ## Minha base atual
 
