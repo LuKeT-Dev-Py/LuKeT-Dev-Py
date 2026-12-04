@@ -1,4 +1,4 @@
-![lukete · Python, Backend e Dados](assets/perfil/cabecalho.svg)
+![lukete · Python, Backend e Dados](assets/perfil/lukete-backend-dados.svg)
 
 **Engenharia de Software na UniCesumar a partir de 2027** · Em preparação para o primeiro estágio
 
@@ -6,7 +6,7 @@
 
 ## Projetos em destaque
 
-[![Career Tracker — aplicação Python com JSON e 9 testes automatizados](assets/perfil/career-tracker.svg)](https://github.com/LuKeT-Dev-Py/career-tracker-python)
+[![Career Tracker — aplicação Python com JSON e 9 testes com unittest](assets/perfil/career-tracker-unittest.svg)](https://github.com/LuKeT-Dev-Py/career-tracker-python)
 
 [Teste que escrevi com unittest](https://github.com/LuKeT-Dev-Py/career-tracker-python#teste-em-destaque) · [Filtro em ação](https://github.com/LuKeT-Dev-Py/career-tracker-python#filtrar-por-status)
 
