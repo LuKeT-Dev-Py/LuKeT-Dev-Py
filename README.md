@@ -36,6 +36,8 @@ Os scripts mostram chaves estrangeiras, filtros e ordenação. É um estudo sepa
 
 ## Estudos em andamento
 
-Aprofundo Python com o curso de Otávio Miranda e práticas próprias. Atualmente, estou trabalhando com persistência de dados e testes automatizados com `unittest`. Também pratico inglês para melhorar a leitura de documentação e a comunicação.
+- **MySQL:** pratico filtros combinados e ordenação no [laboratório de SQL](https://github.com/LuKeT-Dev-Py/estudos-sql). Agora estou estudando como usar `COUNT(*)` e `GROUP BY` para resumir resultados.
+- **Python:** continuo evoluindo o [Career Tracker](https://github.com/LuKeT-Dev-Py/career-tracker-python). A melhoria mais recente no código mostra quantas candidaturas correspondem ao filtro por status. O programa ainda usa JSON; as práticas de MySQL são feitas à parte.
+- **Inglês:** pratico gramática e pronúncia lendo em voz alta e falando sobre meus estudos.
 
 <sub>Base visual original criada com <a href="https://profile-readme-generator.com/">Profile Readme Generator</a>; apresentação reorganizada em Markdown.</sub>
