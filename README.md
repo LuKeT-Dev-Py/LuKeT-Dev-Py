@@ -8,7 +8,7 @@
 
 ## Projetos em destaque
 
-[![Career Tracker — aplicação Python com JSON e 9 testes com unittest](assets/perfil/career-tracker-unittest.svg)](https://github.com/LuKeT-Dev-Py/career-tracker-python)
+[![Career Tracker — aplicação Python com JSON e 10 testes com unittest](assets/perfil/career-tracker-10-testes.svg)](https://github.com/LuKeT-Dev-Py/career-tracker-python)
 
 [Teste que escrevi com unittest](https://github.com/LuKeT-Dev-Py/career-tracker-python#teste-em-destaque) · [Filtro em ação](https://github.com/LuKeT-Dev-Py/career-tracker-python#filtrar-por-status)
 
@@ -25,7 +25,7 @@
 - **Git e GitHub:** branches e pull requests.
 - **Linux e IA:** Pop!_OS, terminal e assistentes de IA para navegação, diagnóstico, personalização e ajustes de configuração.
 
-**Outros projetos:** [Gerenciador de gastos](https://github.com/LuKeT-Dev-Py/gerenciador-de-gastos-python) · [Cinco mini projetos](https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos)
+**Outros projetos:** [Gerenciador de gastos](https://github.com/LuKeT-Dev-Py/gerenciador-de-gastos-python) · [Diário de Bugs](https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos/tree/main/diario-de-bugs) · [Mini projetos](https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos)
 
 ## Estudos em andamento
 
