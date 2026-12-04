@@ -6,16 +6,22 @@ Aprendo desenvolvendo aplicações de terminal, corrigindo erros e registrando a
 
 [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-ant%C3%B4nio-20b040437/)
 
-## Projetos
+## Projetos em destaque
 
-| Projeto | O que faz | O que você encontra no código |
-| --- | --- | --- |
-| [Career Tracker](https://github.com/LuKeT-Dev-Py/career-tracker-python) | Cadastra, lista, filtra por status e edita candidaturas pelo terminal. | Recuperação automática dos dados em JSON ao abrir, validações e nove testes automatizados com `unittest`. |
-| [Estudos de SQL](https://github.com/LuKeT-Dev-Py/estudos-sql) | Laboratório de MySQL com dados fictícios de empresas, vagas e candidaturas. | Tabelas relacionadas por chaves estrangeiras, consultas com filtros e ordenação. É um laboratório separado; o Career Tracker usa JSON. |
-| [Gerenciador de gastos](https://github.com/LuKeT-Dev-Py/gerenciador-de-gastos-python) | Registra, consulta, edita e exclui gastos pessoais. | Funções, filtros por categoria, ordenação, total acumulado e validação de valores e datas. Os dados ficam em memória. |
-| [Mini projetos de estudos](https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos) | Reúne quatro aplicações curtas: registro de estudos, quiz, lista de leituras e analisador de textos. | Prática de funções, módulos, coleções, validação e persistência JSON na Lista de Leituras. Cada pasta tem seu próprio guia de execução. |
+### [Career Tracker](https://github.com/LuKeT-Dev-Py/career-tracker-python)
 
-O Career Tracker é meu projeto principal. Os READMEs mostram como executar os programas, exemplos de uso e os limites de cada versão.
+Aplicação de terminal em Python para cadastrar, filtrar e editar candidaturas.
+O código mostra recuperação automática dos dados em JSON, validações e nove testes com `unittest`.
+
+### [Estudos de SQL](https://github.com/LuKeT-Dev-Py/estudos-sql)
+
+Laboratório de MySQL com dados fictícios de empresas, vagas e candidaturas.
+Os scripts mostram chaves estrangeiras, filtros e ordenação. É um estudo separado da aplicação em Python, que usa JSON.
+
+## Outros projetos
+
+- [Gerenciador de gastos](https://github.com/LuKeT-Dev-Py/gerenciador-de-gastos-python): cadastro, edição e exclusão de gastos, filtros por categoria e total acumulado.
+- [Mini projetos de estudos](https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos): cinco aplicações de terminal, incluindo checklist, quiz e lista de leituras com persistência em JSON.
 
 ## Minha base atual
 
