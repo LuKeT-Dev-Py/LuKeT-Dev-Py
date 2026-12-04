@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="34" viewBox="0 0 91 34" role="img">
+  <title>MySQL</title>
+  <rect x=".5" y=".5" width="90" height="33" rx="8" fill="#141d2b" stroke="#41536b"/>
+  <g fill="none" stroke="#72DDCE" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="12" rx="6" ry="2.5"/><path d="M10 12v8c0 3.3 12 3.3 12 0v-8M10 16c0 3.3 12 3.3 12 0"/></g>
+  <text x="31" y="22" fill="#F3F7FC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="650">MySQL</text>
+</svg>

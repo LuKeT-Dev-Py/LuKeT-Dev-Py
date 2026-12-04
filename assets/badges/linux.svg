@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="81" height="34" viewBox="0 0 81 34" role="img">
+  <title>Linux</title>
+  <rect x=".5" y=".5" width="80" height="33" rx="8" fill="#141d2b" stroke="#41536b"/>
+  <g fill="none" stroke="#F5CE7E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="11" width="14" height="12" rx="2"/><path d="m12 15 2 2-2 2m5 0h3"/></g>
+  <text x="31" y="22" fill="#F3F7FC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="650">Linux</text>
+</svg>

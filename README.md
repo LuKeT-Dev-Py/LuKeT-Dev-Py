@@ -1,10 +1,14 @@
 # João Antônio Pires de Campos
 
-Estudando Python, com interesse em desenvolvimento backend e dados. Estou me preparando para meu primeiro estágio e tenho ingresso previsto em Engenharia de Software na UniCesumar em 2027.
+**Python · Backend e dados**
+
+Estou me preparando para meu primeiro estágio. Começo Engenharia de Software na UniCesumar em 2027.
 
 Aprendo desenvolvendo aplicações de terminal, corrigindo erros e registrando a evolução do código.
 
-[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-ant%C3%B4nio-20b040437/)
+![Python](assets/badges/python.svg) ![MySQL](assets/badges/mysql.svg) ![Git](assets/badges/git.svg) ![Linux](assets/badges/linux.svg)
+
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/jo%C3%A3o-ant%C3%B4nio-20b040437/)
 
 ## Projetos em destaque
 
