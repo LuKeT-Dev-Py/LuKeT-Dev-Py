@@ -14,7 +14,7 @@
 
 [![Estudos de SQL — laboratório separado de MySQL, com modelagem e consultas](assets/perfil/estudos-sql.svg)](https://github.com/LuKeT-Dev-Py/estudos-sql)
 
-[Diagrama do banco](https://github.com/LuKeT-Dev-Py/estudos-sql#relações-do-banco) · [Exercício de filtros](https://github.com/LuKeT-Dev-Py/estudos-sql/blob/main/sql/06_combinar_filtros.sql)
+[Diagrama do banco](https://github.com/LuKeT-Dev-Py/estudos-sql#relações-do-banco) · [Exercício de filtros](https://github.com/LuKeT-Dev-Py/estudos-sql/blob/main/sql/06_combinar_filtros.sql) · [CRUD com MySQL](https://github.com/LuKeT-Dev-Py/estudos-sql/blob/main/sql/07_crud_candidaturas.sql)
 
 ## Minha base atual
 
