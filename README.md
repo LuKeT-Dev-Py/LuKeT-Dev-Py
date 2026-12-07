@@ -21,7 +21,7 @@
 ![Python](assets/badges/python.svg) ![MySQL](assets/badges/mysql.svg) ![Git](assets/badges/git.svg) ![Linux](assets/badges/linux.svg)
 
 - **Python:** funções, módulos, listas e dicionários, tratamento de erros, arquivos JSON e [testes com `unittest`](https://github.com/LuKeT-Dev-Py/career-tracker-python#testes).
-- **SQL com MySQL:** criação de tabelas com chaves primárias e estrangeiras, filtros e ordenação de consultas no [laboratório de SQL](https://github.com/LuKeT-Dev-Py/estudos-sql).
+- **SQL com MySQL:** chaves primárias e estrangeiras, filtros, ordenação e `INNER JOIN` para relacionar empresas, vagas e candidaturas no [laboratório de SQL](https://github.com/LuKeT-Dev-Py/estudos-sql).
 - **Git e GitHub:** branches e pull requests.
 - **Linux e IA:** Pop!_OS, terminal e assistentes de IA para navegação, diagnóstico, personalização e ajustes de configuração.
 
@@ -29,7 +29,7 @@
 
 ## Estudos em andamento
 
-- **MySQL:** agregações com `COUNT(*)` e `GROUP BY`.
+- **MySQL:** próximo estudo: comparar `INNER JOIN` e `LEFT JOIN` para entender o que acontece quando não há correspondência.
 - **Python:** melhorias no Career Tracker, como a contagem de resultados no filtro por status. O projeto usa JSON; o laboratório MySQL é separado.
 - **Inglês:** gramática e pronúncia com leitura em voz alta.
 
