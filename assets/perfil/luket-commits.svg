@@ -20,7 +20,7 @@
     <text x="22" y="47" font-size="33" font-weight="700" fill="#f7f8ff">LuKeT</text>
     <text x="22" y="81" font-size="23" font-weight="700" fill="#a7efe4">Python &#183; Backend e Dados</text>
     <circle cx="556" cy="55" r="40" fill="#13283c" stroke="#73e6cf" stroke-width="2"/>
-    <text id="commit-count" x="556" y="56" text-anchor="middle" font-size="28" font-weight="700" fill="#f7f8ff">103</text>
+    <text id="commit-count" x="556" y="56" text-anchor="middle" font-size="28" font-weight="700" fill="#f7f8ff">106</text>
     <text x="556" y="74" text-anchor="middle" font-size="12" fill="#a7efe4">commits</text>
   </g>
 </svg>
