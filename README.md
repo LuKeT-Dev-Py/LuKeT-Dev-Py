@@ -8,7 +8,7 @@
 
 ## Projetos em destaque
 
-[![Career Tracker — aplicação Python com JSON e 10 testes com unittest](assets/perfil/career-tracker-10-testes.svg)](https://github.com/LuKeT-Dev-Py/career-tracker-python)
+[![Career Tracker — aplicação Python com JSON e 11 testes com unittest](assets/perfil/career-tracker-11-testes.svg)](https://github.com/LuKeT-Dev-Py/career-tracker-python)
 
 [Teste que escrevi com unittest](https://github.com/LuKeT-Dev-Py/career-tracker-python#teste-em-destaque) · [Filtro em ação](https://github.com/LuKeT-Dev-Py/career-tracker-python#filtrar-por-status)
 
