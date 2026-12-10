@@ -29,7 +29,7 @@
 
 ## Estudos em andamento
 
-- **Python:** melhorias no Career Tracker, como a contagem de resultados no filtro por status. O projeto usa JSON; o laboratório MySQL é separado.
+- **Python:** prática de validação de entradas no Career Tracker. O projeto usa JSON; o laboratório MySQL é separado.
 - **Inglês:** gramática e pronúncia com leitura em voz alta.
 
 <sub>Base visual original criada com <a href="https://profile-readme-generator.com/">Profile Readme Generator</a>; apresentação reorganizada em Markdown.</sub>
