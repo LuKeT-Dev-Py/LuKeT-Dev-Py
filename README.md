@@ -21,7 +21,7 @@
 ![Python](assets/badges/python.svg) ![MySQL](assets/badges/mysql.svg) ![Git](assets/badges/git.svg) ![Linux](assets/badges/linux.svg)
 
 - **Python:** funções, módulos, listas e dicionários, tratamento de erros, arquivos JSON e [testes com `unittest`](https://github.com/LuKeT-Dev-Py/career-tracker-python#testes).
-- **SQL com MySQL:** chaves primárias e estrangeiras, filtros, ordenação e [`INNER JOIN` e `LEFT JOIN`](https://github.com/LuKeT-Dev-Py/estudos-sql/blob/main/sql/08_inner_join_e_left_join.sql) para relacionar empresas, vagas e candidaturas.
+- **SQL com MySQL:** modelagem relacional, chaves primárias e estrangeiras, normalização e integridade (`NOT NULL`); filtros, ordenação, `INNER JOIN` e `LEFT JOIN`, agregações (`COUNT`, `GROUP BY`) e subconsultas com `IN`.
 - **Git e GitHub:** branches e pull requests.
 - **Linux e IA:** Pop!_OS, terminal e assistentes de IA para navegação, diagnóstico, personalização e ajustes de configuração.
 
