@@ -26,7 +26,7 @@
 - **Git e GitHub:** branches e pull requests.
 - **Linux e IA:** Pop!_OS, terminal e assistentes de IA para navegação, diagnóstico, personalização e ajustes de configuração.
 
-**Outros projetos:** [Gerenciador de gastos](https://github.com/LuKeT-Dev-Py/gerenciador-de-gastos-python) · [Diário de Bugs](https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos/tree/main/diario-de-bugs) · [Mini projetos](https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos)
+**Outros projetos:** [Gerenciador de gastos](https://github.com/LuKeT-Dev-Py/gerenciador-de-gastos-python) · [Controle de Empréstimos](https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos/tree/main/controle-de-emprestimos) · [Mini projetos](https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos)
 
 ## Estudos em andamento
 
